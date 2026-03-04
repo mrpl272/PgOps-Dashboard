@@ -1,4 +1,0 @@
-  File "/Users/mrpl272/Desktop/projects/anti-gravity/load_test.py", line 15
-    cur.execute(\"\"\"
-                 ^
-SyntaxError: unexpected character after line continuation character

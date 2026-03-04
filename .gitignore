@@ -1,0 +1,23 @@
+# Environments
+venv/
+env/
+.venv/
+.env/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Database Data and PID files
+local_pg_data/
+*.pid
+
+# Logs
+*.log
+logfile
+
+# IDE / OS files
+.DS_Store
+.vscode/
+.idea/
